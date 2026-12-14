@@ -1,0 +1,2 @@
+# Dependências temporárias usadas apenas pelo script de imagens (npm install --no-save sharp)
+node_modules/
