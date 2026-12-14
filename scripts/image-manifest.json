@@ -1,0 +1,494 @@
+{
+  "financeiro": {
+    "width": 1745,
+    "height": 867,
+    "variants": [
+      {
+        "file": "img/financeiro-480.0abac845.webp",
+        "width": 480,
+        "height": 238,
+        "kb": 9.7
+      },
+      {
+        "file": "img/financeiro-720.89730512.webp",
+        "width": 720,
+        "height": 358,
+        "kb": 17
+      },
+      {
+        "file": "img/financeiro-1080.dac79936.webp",
+        "width": 1080,
+        "height": 537,
+        "kb": 32.2
+      },
+      {
+        "file": "img/financeiro-1745.c10840e9.webp",
+        "width": 1745,
+        "height": 867,
+        "kb": 63.5
+      }
+    ]
+  },
+  "home": {
+    "width": 1770,
+    "height": 907,
+    "variants": [
+      {
+        "file": "img/home-480.85fef293.webp",
+        "width": 480,
+        "height": 246,
+        "kb": 17.4
+      },
+      {
+        "file": "img/home-800.3a81e7f3.webp",
+        "width": 800,
+        "height": 410,
+        "kb": 37.1
+      },
+      {
+        "file": "img/home-1200.3a3dad8b.webp",
+        "width": 1200,
+        "height": 615,
+        "kb": 66.2
+      },
+      {
+        "file": "img/home-1770.a0fead88.webp",
+        "width": 1770,
+        "height": 907,
+        "kb": 110.4
+      }
+    ]
+  },
+  "agenda": {
+    "width": 1732,
+    "height": 762,
+    "variants": [
+      {
+        "file": "img/agenda-480.137409e3.webp",
+        "width": 480,
+        "height": 211,
+        "kb": 8.5
+      },
+      {
+        "file": "img/agenda-800.c408381c.webp",
+        "width": 800,
+        "height": 352,
+        "kb": 18.3
+      },
+      {
+        "file": "img/agenda-1200.9e35969f.webp",
+        "width": 1200,
+        "height": 528,
+        "kb": 33.3
+      },
+      {
+        "file": "img/agenda-1732.f5587888.webp",
+        "width": 1732,
+        "height": 762,
+        "kb": 55.3
+      }
+    ]
+  },
+  "agenda-detalhes": {
+    "width": 1736,
+    "height": 822,
+    "variants": [
+      {
+        "file": "img/agenda-detalhes-480.b466f1de.webp",
+        "width": 480,
+        "height": 227,
+        "kb": 11.1
+      },
+      {
+        "file": "img/agenda-detalhes-800.a1e8a29c.webp",
+        "width": 800,
+        "height": 379,
+        "kb": 24.3
+      },
+      {
+        "file": "img/agenda-detalhes-1200.24b1b9d2.webp",
+        "width": 1200,
+        "height": 568,
+        "kb": 45.4
+      },
+      {
+        "file": "img/agenda-detalhes-1736.cefa4087.webp",
+        "width": 1736,
+        "height": 822,
+        "kb": 80.9
+      }
+    ]
+  },
+  "habitos": {
+    "width": 1747,
+    "height": 862,
+    "variants": [
+      {
+        "file": "img/habitos-480.377f24cc.webp",
+        "width": 480,
+        "height": 237,
+        "kb": 15.1
+      },
+      {
+        "file": "img/habitos-800.8d9508e9.webp",
+        "width": 800,
+        "height": 395,
+        "kb": 32.3
+      },
+      {
+        "file": "img/habitos-1200.71460987.webp",
+        "width": 1200,
+        "height": 592,
+        "kb": 60.3
+      },
+      {
+        "file": "img/habitos-1747.fd02ec28.webp",
+        "width": 1747,
+        "height": 862,
+        "kb": 107.2
+      }
+    ]
+  },
+  "habitos-registros": {
+    "width": 1737,
+    "height": 626,
+    "variants": [
+      {
+        "file": "img/habitos-registros-480.d56a4a3b.webp",
+        "width": 480,
+        "height": 173,
+        "kb": 5.3
+      },
+      {
+        "file": "img/habitos-registros-800.9690eb79.webp",
+        "width": 800,
+        "height": 288,
+        "kb": 12.1
+      },
+      {
+        "file": "img/habitos-registros-1200.1c0aa64f.webp",
+        "width": 1200,
+        "height": 432,
+        "kb": 23.9
+      },
+      {
+        "file": "img/habitos-registros-1737.3e7efb17.webp",
+        "width": 1737,
+        "height": 626,
+        "kb": 40.6
+      }
+    ]
+  },
+  "metas": {
+    "width": 1730,
+    "height": 877,
+    "variants": [
+      {
+        "file": "img/metas-480.438c86b8.webp",
+        "width": 480,
+        "height": 243,
+        "kb": 13.6
+      },
+      {
+        "file": "img/metas-800.1a79691c.webp",
+        "width": 800,
+        "height": 406,
+        "kb": 30.2
+      },
+      {
+        "file": "img/metas-1200.eb8a2108.webp",
+        "width": 1200,
+        "height": 608,
+        "kb": 57.6
+      },
+      {
+        "file": "img/metas-1730.00385e4a.webp",
+        "width": 1730,
+        "height": 877,
+        "kb": 100.3
+      }
+    ]
+  },
+  "profissional": {
+    "width": 1742,
+    "height": 845,
+    "variants": [
+      {
+        "file": "img/profissional-480.0b57bde4.webp",
+        "width": 480,
+        "height": 233,
+        "kb": 9.4
+      },
+      {
+        "file": "img/profissional-800.3e5e32e2.webp",
+        "width": 800,
+        "height": 388,
+        "kb": 20.3
+      },
+      {
+        "file": "img/profissional-1200.b125022a.webp",
+        "width": 1200,
+        "height": 582,
+        "kb": 37.6
+      },
+      {
+        "file": "img/profissional-1742.f584db01.webp",
+        "width": 1742,
+        "height": 845,
+        "kb": 61.9
+      }
+    ]
+  },
+  "desejos": {
+    "width": 852,
+    "height": 552,
+    "variants": [
+      {
+        "file": "img/desejos-480.62f963fb.webp",
+        "width": 480,
+        "height": 311,
+        "kb": 19.4
+      },
+      {
+        "file": "img/desejos-852.200c670f.webp",
+        "width": 852,
+        "height": 552,
+        "kb": 47.6
+      }
+    ]
+  },
+  "habitos-progresso": {
+    "width": 311,
+    "height": 497,
+    "variants": [
+      {
+        "file": "img/habitos-progresso-311.6a76a27a.webp",
+        "width": 311,
+        "height": 497,
+        "kb": 8.9
+      }
+    ]
+  },
+  "mockup-geral": {
+    "width": 2048,
+    "height": 2048,
+    "variants": [
+      {
+        "file": "img/mockup-geral-480.298ae16c.webp",
+        "width": 480,
+        "height": 480,
+        "kb": 10.3
+      },
+      {
+        "file": "img/mockup-geral-768.06bb08bc.webp",
+        "width": 768,
+        "height": 768,
+        "kb": 21
+      },
+      {
+        "file": "img/mockup-geral-1080.c4621629.webp",
+        "width": 1080,
+        "height": 1080,
+        "kb": 36.6
+      },
+      {
+        "file": "img/mockup-geral-1440.193deb29.webp",
+        "width": 1440,
+        "height": 1440,
+        "kb": 56.4
+      },
+      {
+        "file": "img/mockup-geral-2048.33bb99ec.webp",
+        "width": 2048,
+        "height": 2048,
+        "kb": 103.4
+      }
+    ]
+  },
+  "mockup-movimentos": {
+    "width": 2048,
+    "height": 2048,
+    "variants": [
+      {
+        "file": "img/mockup-movimentos-480.30a82761.webp",
+        "width": 480,
+        "height": 480,
+        "kb": 9.2
+      },
+      {
+        "file": "img/mockup-movimentos-768.22a0f1c9.webp",
+        "width": 768,
+        "height": 768,
+        "kb": 20.9
+      },
+      {
+        "file": "img/mockup-movimentos-1080.d99fc5ea.webp",
+        "width": 1080,
+        "height": 1080,
+        "kb": 39.2
+      },
+      {
+        "file": "img/mockup-movimentos-1440.1b6f8348.webp",
+        "width": 1440,
+        "height": 1440,
+        "kb": 63.5
+      },
+      {
+        "file": "img/mockup-movimentos-2048.62cbccb9.webp",
+        "width": 2048,
+        "height": 2048,
+        "kb": 145.7
+      }
+    ]
+  },
+  "mockup-categorias": {
+    "width": 2048,
+    "height": 2048,
+    "variants": [
+      {
+        "file": "img/mockup-categorias-480.2df43d4e.webp",
+        "width": 480,
+        "height": 480,
+        "kb": 10.4
+      },
+      {
+        "file": "img/mockup-categorias-768.731d8efd.webp",
+        "width": 768,
+        "height": 768,
+        "kb": 22.2
+      },
+      {
+        "file": "img/mockup-categorias-1080.17638829.webp",
+        "width": 1080,
+        "height": 1080,
+        "kb": 37.6
+      },
+      {
+        "file": "img/mockup-categorias-1440.45a25e6a.webp",
+        "width": 1440,
+        "height": 1440,
+        "kb": 58.5
+      },
+      {
+        "file": "img/mockup-categorias-2048.f6103cb8.webp",
+        "width": 2048,
+        "height": 2048,
+        "kb": 123.7
+      }
+    ]
+  },
+  "mockup-resumo": {
+    "width": 2048,
+    "height": 2048,
+    "variants": [
+      {
+        "file": "img/mockup-resumo-480.3d0790b6.webp",
+        "width": 480,
+        "height": 480,
+        "kb": 8.8
+      },
+      {
+        "file": "img/mockup-resumo-768.e776cd50.webp",
+        "width": 768,
+        "height": 768,
+        "kb": 18.8
+      },
+      {
+        "file": "img/mockup-resumo-1080.6abc5a89.webp",
+        "width": 1080,
+        "height": 1080,
+        "kb": 32
+      },
+      {
+        "file": "img/mockup-resumo-1440.3a779ac9.webp",
+        "width": 1440,
+        "height": 1440,
+        "kb": 51.1
+      },
+      {
+        "file": "img/mockup-resumo-2048.094b4cb5.webp",
+        "width": 2048,
+        "height": 2048,
+        "kb": 93.4
+      }
+    ]
+  },
+  "mockup-investimentos": {
+    "width": 2048,
+    "height": 2048,
+    "variants": [
+      {
+        "file": "img/mockup-investimentos-480.8949fbe4.webp",
+        "width": 480,
+        "height": 480,
+        "kb": 9.8
+      },
+      {
+        "file": "img/mockup-investimentos-768.6e4bfcc6.webp",
+        "width": 768,
+        "height": 768,
+        "kb": 20.4
+      },
+      {
+        "file": "img/mockup-investimentos-1080.63aad462.webp",
+        "width": 1080,
+        "height": 1080,
+        "kb": 36.3
+      },
+      {
+        "file": "img/mockup-investimentos-1440.b5c50724.webp",
+        "width": 1440,
+        "height": 1440,
+        "kb": 60.8
+      },
+      {
+        "file": "img/mockup-investimentos-2048.2f5bff95.webp",
+        "width": 2048,
+        "height": 2048,
+        "kb": 112.3
+      }
+    ]
+  },
+  "demo-poster": {
+    "width": 1440,
+    "height": 662,
+    "variants": [
+      {
+        "file": "img/demo-poster-720.f47ba1b1.webp",
+        "width": 720,
+        "height": 331,
+        "kb": 17.4
+      },
+      {
+        "file": "img/demo-poster-1440.a0a20628.webp",
+        "width": 1440,
+        "height": 662,
+        "kb": 40.3
+      }
+    ]
+  },
+  "demo-poster-mobile": {
+    "width": 840,
+    "height": 774,
+    "variants": [
+      {
+        "file": "img/demo-poster-mobile-840.8ea16f46.webp",
+        "width": 840,
+        "height": 774,
+        "kb": 20.7
+      }
+    ]
+  },
+  "og-image": {
+    "width": 1200,
+    "height": 630,
+    "variants": [
+      {
+        "file": "img/og-image-1200.01f6cfa4.jpg",
+        "width": 1200,
+        "height": 630,
+        "kb": 46.1
+      }
+    ]
+  }
+}
