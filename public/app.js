@@ -24,3 +24,31 @@ try{if(localStorage.getItem('tudo-certinho-language')==='en')setLanguage('en')}c
 // Keep the demo framing in sync with viewport changes, including the review toolbar.
 const demoVideo=document.querySelector('.demo-player video');
 if(demoVideo){const demoSources=[...demoVideo.querySelectorAll('source')];const mobileDemo=matchMedia('(max-width: 700px)');function selectDemo(){const chosen=demoSources[mobileDemo.matches?0:1];if(!chosen||demoVideo.getAttribute('src')===chosen.getAttribute('src'))return;demoVideo.pause();demoVideo.src=chosen.getAttribute('src');demoVideo.load()}mobileDemo.addEventListener('change',selectDemo);selectDemo()}
+
+/* Tudo Certinho | rastreamento (15/12/2026)
+   1. Repassa UTMs, src, sck e fbclid da URL da página para todos os links da Kiwify.
+   2. Dispara AddToCart no Pixel quando alguém clica em um botão de compra
+      (a Kiwify já envia InitiateCheckout ao abrir o checkout; usar outro nome evita contar duas vezes). */
+(function(){
+  var KEYS=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','src','sck','fbclid'];
+  var params={};
+  try{
+    var q=new URLSearchParams(location.search);
+    KEYS.forEach(function(k){var v=q.get(k);if(v)params[k]=v});
+    if(Object.keys(params).length){sessionStorage.setItem('tc-utms',JSON.stringify(params))}
+    else{params=JSON.parse(sessionStorage.getItem('tc-utms')||'{}')}
+  }catch(e){}
+  var links=document.querySelectorAll('a[href*="pay.kiwify.com.br"]');
+  links.forEach(function(a){
+    try{
+      var url=new URL(a.href);
+      Object.keys(params).forEach(function(k){if(!url.searchParams.has(k))url.searchParams.set(k,params[k])});
+      a.href=url.toString();
+    }catch(e){}
+    a.addEventListener('click',function(){
+      if(typeof fbq==='function'){
+        fbq('track','AddToCart',{value:39.90,currency:'BRL',content_name:'Tudo Certinho',content_type:'product'});
+      }
+    });
+  });
+})();
